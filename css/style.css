@@ -1,0 +1,233 @@
+@import url();
+
+*,
+*:after,
+*::before{
+    -webkit-box-sizing: border-box;
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+:active,
+:hover,
+:focus{
+    outline: 0 !important;
+    outline-offset: 0;
+}
+
+a,
+a:hover {
+    color: var(#cb216e)  !important;
+}
+
+.for_padin {
+    margin-left: 350px;
+}
+
+ul li{
+    padding: 0px 5px;
+}
+
+li a{
+    text-decoration: none;
+    color: #cb216e !important;
+    font-weight: bold;
+}
+
+.main-btn {
+    margin-left: 60px;
+    margin-top: 5px;
+    border: none;
+    background-color: #cb216e ;
+    border: 2px solid #cb216e;
+    color: white;
+    padding: 3px 8px;
+}
+li a:hover{
+    color: rgb(135, 181, 234) !important;
+    font-weight: 500;
+}
+.main-btn:hover {
+    background-color: transparent;
+    background-color:rgb(255, 255, 255);
+    color: black;
+}
+.newdiv h1 {
+    position: absolute;
+    top: 260px;
+    left: 70px;
+}
+.newdiv h6 {
+    position: absolute;
+    top: 380px;
+    left: 70px;
+    font-size: 18px;
+}
+.newdiv .btn-1 {
+    margin-left: 60px;
+    margin-top: 5px;
+    border: none;
+    background-color: #cb216e ;
+    border: 2px solid #cb216e;
+    color: white;
+    padding: 6px 20px;
+    position: absolute;
+    top: 480px;
+    left: 70px;
+}
+.newdiv .btn-1:hover{
+    background-color: transparent;
+    background-color:rgb(255, 255, 255);
+    color: black;
+}
+.newdiv .btn-2{
+    margin-left: 60px;
+    margin-top: 5px;
+    border: none;
+    padding: 8px 22px;
+    position: absolute;
+    top: 480px;
+    left: 250px;
+   background-color: rgb(243, 250, 255);
+}
+.second-div h1{
+    position: absolute;
+    top: 760px;
+    left: 780px;
+    font-family: sans-serif;
+}
+.second-div h6{
+    position: absolute;
+    top:920px ;
+    left: 780px;
+    font-size:15px ;
+}
+.second-div .btn-1{
+    margin-left: 60px;
+    margin-top: 5px;
+    border: none;
+    background-color: #cb216e ;
+    border: 2px solid #cb216e;
+    color: white;
+    padding: 6px 20px;
+    position: absolute;
+    top: 1000px;
+    left: 722px;
+}
+.second-div .btn-1:hover{
+    background-color: transparent;
+    background-color:rgb(255, 255, 255);
+    color: black;
+}
+.emptydiv .btn-1 {
+    margin-top: 23px;
+    border: none;
+    background-color: #cb216e ;
+    border: 2px solid #cb216e;
+    color: white;
+    padding: 6px 20px;
+}
+.emptydiv .btn-1:hover{
+    background-color: transparent;
+    background-color:rgb(255, 255, 255);
+    color: black;
+}
+.imgdiv{
+    position: relative;
+}
+.imgdiv h1{
+    position: absolute;
+    bottom: 170px;
+    left: 330px;
+    font-size: 30px !important;
+}
+.imgdiv p{
+    position: absolute;
+    bottom:110px ;
+    left: 210px;
+    font-size: 15px;
+}
+.imgdiv .btn-1{
+    margin-top: 23px;
+    border: none;
+    background-color: #cb216e ;
+    border: 2px solid #cb216e;
+    color: white;
+    padding: 6px 20px;
+    position: absolute;
+    bottom:60px;
+    left:560px ;
+}
+.imgdiv .btn-1:hover{
+    background-color: transparent;
+    background-color:rgb(255, 255, 255);
+    color: black;
+}
+.n-btn {
+    background-color: #cb216e;
+    color: white;
+    border: 2px solid #cb216e;
+}
+.n-btn:hover {
+    background-color: transparent;
+    background-color:rgb(255, 255, 255);
+    color: black;
+}
+.opticediv{
+    position: relative;
+}
+.opticediv h2{
+    position: absolute;
+    color: white;
+    bottom: 70px;
+    font-family: 'Lucida Sans';
+    left: 190px;
+}
+.opticediv button{
+    margin-top: 23px;
+    border: none;
+    background-color: #cb216e ;
+    border: 2px solid #cb216e;
+    color: white;
+    padding: 6px 20px;
+    position: absolute;
+    bottom: 70px;
+    left: 75%;
+}
+.opticediv button:hover {
+    background-color: transparent;
+    background-color:rgb(255, 255, 255);
+    color: black;
+}
+.msdiv input{
+    padding: 4px 0px;
+    padding-right: 280px;
+    padding-left: 10px;
+    border: 2px solid #cb216e; 
+    margin-left: 280px;
+}
+.msdiv button {
+    margin-top: 13px;
+    border: none;
+    background-color: #cb216e ;
+    border: 2px solid #cb216e;
+    color: white;
+    padding: 4px 20px;
+}
+.msdiv button:hover{
+    background-color: transparent;
+    background-color:rgb(255, 255, 255);
+    color: black;
+}
+.enddiv p{
+    color: white;
+    padding: 0px 40px;
+    padding-top: 40px;
+}
+.ffdiv {
+    font-size: 10px !important;
+    padding-top: 60px;
+    color: white;
+    letter-spacing: 2px;
+}
